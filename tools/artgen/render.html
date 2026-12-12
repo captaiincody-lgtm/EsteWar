@@ -1,0 +1,28 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body>
+<script src="data.js"></script><script src="draw_core.js"></script><script src="draw_char.js"></script><script src="draw_robot.js"></script><script src="draw_world.js"></script>
+<script>
+const RS=2.6; // pixels per art unit
+const CH_ANIMS={idle:8,walk:12,attack:12,death:10};
+const WALK_RATE={tincan:8,scuttler:16,zapper:9,brute:6.5,drone:3,boomer:7,goldguard:8.5,bulwark:6.8,patchbot:3,longshot:7,nanoswarm:20,arachno:8,blinker:10,titan:4.6,prism:7.5,hive:3,jugg:6,shredder:13,mortar:6,omega:2,boss:4.2};
+const RB_ANIMS={idle:6,walk:12,attack:10};
+function charFrameParams(anim,i){const n=CH_ANIMS[anim];
+  if(anim==='idle')return {t:i/n*(2*Math.PI/2.4)};
+  if(anim==='walk')return {t:i/n*(2*Math.PI/9.5),walk:true};
+  if(anim==='attack')return {t:0.3+i*0.05,atk:(i+0.5)/n,spin:true};
+  return {t:0.2,dead:(i+1)/n*0.42};}
+function robotFrameParams(type,anim,i){const n=RB_ANIMS[anim];
+  if(anim==='idle')return {t:i/n*1.2};
+  if(anim==='walk')return {t:i/n*(2*Math.PI/WALK_RATE[type]),walk:true};
+  return {t:0.3+i*0.06,atk:(i+0.5)/n};}
+function drawCharF(c,cid,tier,ax,ay,anim,i){drawChar(c,cid,tier,ax,ay,RS,charFrameParams(anim,i));}
+function drawRobotF(c,type,ax,ay,anim,i){const p=robotFrameParams(type,anim,i);p.lvl=4;drawRobot(c,type,ax,ay,ROBOTS[type].s*RS,p);}
+function bboxOf(cv){const d=cv.getContext('2d').getImageData(0,0,cv.width,cv.height).data;let x0=1e9,y0=1e9,x1=-1,y1=-1;for(let y=0;y<cv.height;y++)for(let x=0;x<cv.width;x++){if(d[(y*cv.width+x)*4+3]>6){if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y;}}return x1<0?null:[x0,y0,x1,y1];}
+function scratch(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c;}
+// measure union bbox for a draw function list
+function measure(fns,W,H,ax,ay){let u=null;for(const fn of fns){const cv=scratch(W,H);const c=cv.getContext('2d');c.lineJoin='round';c.lineCap='round';fn(c,ax,ay);const b=bboxOf(cv);if(!b)continue;u=u?[Math.min(u[0],b[0]),Math.min(u[1],b[1]),Math.max(u[2],b[2]),Math.max(u[3],b[3])]:b;}return u;}
+function sheet(fns,cellW,cellH,offX,offY,cols){const rows=Math.ceil(fns.length/cols);const cv=scratch(cellW*cols,cellH*rows);const c=cv.getContext('2d');c.lineJoin='round';c.lineCap='round';
+  fns.forEach((fn,i)=>{c.save();c.beginPath();c.rect((i%cols)*cellW,Math.floor(i/cols)*cellH,cellW,cellH);c.clip();fn(c,(i%cols)*cellW+offX,Math.floor(i/cols)*cellH+offY);c.restore();});return cv;}
+function charFns(cid,tier){const out=[];for(const a in CH_ANIMS)for(let i=0;i<CH_ANIMS[a];i++)out.push((c,x,y)=>drawCharF(c,cid,tier,x,y,a,i));return out;}
+function robotFns(type){const out=[];for(const a in RB_ANIMS)for(let i=0;i<RB_ANIMS[a];i++)out.push((c,x,y)=>drawRobotF(c,type,x,y,a,i));return out;}
+window.API={charFns,robotFns,measure,sheet,CH_ANIMS,RB_ANIMS,RS};
+</script></body></html>

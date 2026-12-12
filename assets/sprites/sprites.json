@@ -1,0 +1,883 @@
+{
+ "chars": {
+  "cell": [
+   458,
+   298
+  ],
+  "anchor": [
+   220,
+   250
+  ],
+  "cols": 8,
+  "scale": 2.6,
+  "anims": {
+   "idle": [
+    0,
+    8
+   ],
+   "walk": [
+    8,
+    12
+   ],
+   "attack": [
+    20,
+    12
+   ],
+   "death": [
+    32,
+    10
+   ]
+  }
+ },
+ "robots": {
+  "cols": 8,
+  "scale": 2.6,
+  "anims": {
+   "idle": [
+    0,
+    6
+   ],
+   "walk": [
+    6,
+    12
+   ],
+   "attack": [
+    18,
+    10
+   ]
+  },
+  "types": {
+   "tincan": {
+    "cell": [
+     122,
+     164
+    ],
+    "anchor": [
+     71,
+     147
+    ]
+   },
+   "scuttler": {
+    "cell": [
+     93,
+     83
+    ],
+    "anchor": [
+     56,
+     67
+    ]
+   },
+   "zapper": {
+    "cell": [
+     212,
+     223
+    ],
+    "anchor": [
+     124,
+     192
+    ]
+   },
+   "brute": {
+    "cell": [
+     239,
+     294
+    ],
+    "anchor": [
+     136,
+     274
+    ]
+   },
+   "drone": {
+    "cell": [
+     138,
+     175
+    ],
+    "anchor": [
+     74,
+     158
+    ]
+   },
+   "boomer": {
+    "cell": [
+     130,
+     151
+    ],
+    "anchor": [
+     65,
+     118
+    ]
+   },
+   "goldguard": {
+    "cell": [
+     244,
+     242
+    ],
+    "anchor": [
+     176,
+     223
+    ]
+   },
+   "bulwark": {
+    "cell": [
+     177,
+     236
+    ],
+    "anchor": [
+     106,
+     217
+    ]
+   },
+   "patchbot": {
+    "cell": [
+     150,
+     181
+    ],
+    "anchor": [
+     95,
+     136
+    ]
+   },
+   "longshot": {
+    "cell": [
+     291,
+     207
+    ],
+    "anchor": [
+     243,
+     189
+    ]
+   },
+   "nanoswarm": {
+    "cell": [
+     56,
+     45
+    ],
+    "anchor": [
+     28,
+     32
+    ]
+   },
+   "arachno": {
+    "cell": [
+     300,
+     218
+    ],
+    "anchor": [
+     200,
+     198
+    ]
+   },
+   "blinker": {
+    "cell": [
+     238,
+     193
+    ],
+    "anchor": [
+     137,
+     175
+    ]
+   },
+   "titan": {
+    "cell": [
+     425,
+     414
+    ],
+    "anchor": [
+     249,
+     390
+    ]
+   },
+   "prism": {
+    "cell": [
+     246,
+     300
+    ],
+    "anchor": [
+     123,
+     282
+    ]
+   },
+   "hive": {
+    "cell": [
+     334,
+     292
+    ],
+    "anchor": [
+     188,
+     271
+    ]
+   },
+   "jugg": {
+    "cell": [
+     402,
+     353
+    ],
+    "anchor": [
+     237,
+     328
+    ]
+   },
+   "shredder": {
+    "cell": [
+     150,
+     187
+    ],
+    "anchor": [
+     89,
+     169
+    ]
+   },
+   "mortar": {
+    "cell": [
+     200,
+     267
+    ],
+    "anchor": [
+     127,
+     248
+    ]
+   },
+   "omega": {
+    "cell": [
+     649,
+     654
+    ],
+    "anchor": [
+     325,
+     586
+    ]
+   },
+   "boss": {
+    "cell": [
+     530,
+     564
+    ],
+    "anchor": [
+     380,
+     543
+    ]
+   }
+  }
+ },
+ "bases": {
+  "outpost_0": {
+   "origin": [
+    52,
+    486
+   ],
+   "scale": 3.2
+  },
+  "outpost_0_live": {
+   "origin": [
+    -93,
+    454
+   ],
+   "scale": 3.2,
+   "frames": 24,
+   "fw": 326,
+   "fh": 534,
+   "fps": 4.774648298212691
+  },
+  "outpost_1": {
+   "origin": [
+    45,
+    519
+   ],
+   "scale": 3.2
+  },
+  "outpost_1_live": {
+   "origin": [
+    -91,
+    231
+   ],
+   "scale": 3.2,
+   "frames": 24,
+   "fw": 317,
+   "fh": 151,
+   "fps": 4.774648298212691
+  },
+  "outpost_2": {
+   "origin": [
+    19,
+    730
+   ],
+   "scale": 3.2
+  },
+  "outpost_2_live": {
+   "origin": [
+    -363,
+    834
+   ],
+   "scale": 3.2,
+   "frames": 24,
+   "fw": 91,
+   "fh": 119,
+   "fps": 4.774648298212691
+  },
+  "outpost_3": {
+   "origin": [
+    20,
+    761
+   ],
+   "scale": 3.2
+  },
+  "outpost_3_live": {
+   "origin": [
+    -40,
+    674
+   ],
+   "scale": 3.2,
+   "frames": 24,
+   "fw": 368,
+   "fh": 549,
+   "fps": 4.774648298212691
+  },
+  "outpost_4": {
+   "origin": [
+    32,
+    416
+   ],
+   "scale": 3.2
+  },
+  "outpost_4_live": {
+   "origin": [
+    3,
+    451
+   ],
+   "scale": 3.2,
+   "frames": 24,
+   "fw": 108,
+   "fh": 108,
+   "fps": 4.774648298212691
+  },
+  "outpost_5": {
+   "origin": [
+    19,
+    681
+   ],
+   "scale": 3.2
+  },
+  "outpost_5_live": {
+   "origin": [
+    -39,
+    689
+   ],
+   "scale": 3.2,
+   "frames": 24,
+   "fw": 530,
+   "fh": 87,
+   "fps": 4.774648298212691
+  },
+  "outpost_6": {
+   "origin": [
+    26,
+    733
+   ],
+   "scale": 3.2
+  },
+  "outpost_6_glow": {
+   "origin": [
+    21,
+    566
+   ],
+   "scale": 3.2
+  },
+  "outpost_6_live": {
+   "origin": [
+    -17,
+    796
+   ],
+   "scale": 3.2,
+   "frames": 24,
+   "fw": 511,
+   "fh": 366,
+   "fps": 4.774648298212691
+  },
+  "outpost_7": {
+   "origin": [
+    33,
+    807
+   ],
+   "scale": 3.2
+  },
+  "outpost_7_glow": {
+   "origin": [
+    -74,
+    803
+   ],
+   "scale": 3.2
+  },
+  "outpost_7_live": {
+   "origin": [
+    -80,
+    617
+   ],
+   "scale": 3.2,
+   "frames": 24,
+   "fw": 377,
+   "fh": 146,
+   "fps": 4.774648298212691
+  },
+  "factory": {
+   "origin": [
+    4,
+    845
+   ],
+   "scale": 3.2
+  },
+  "goldtower": {
+   "origin": [
+    -12,
+    1084
+   ],
+   "scale": 3.2
+  },
+  "gear": {
+   "origin": [
+    89,
+    89
+   ],
+   "scale": 3.2
+  },
+  "shutter": {
+   "origin": [
+    6,
+    6
+   ],
+   "scale": 3.2
+  },
+  "saw_eye": {
+   "origin": [
+    162,
+    162
+   ],
+   "scale": 3.2
+  },
+  "dollar": {
+   "origin": [
+    67,
+    165
+   ],
+   "scale": 3.2
+  }
+ },
+ "guns": {
+  "gun_0_1": {
+   "origin": [
+    91,
+    79
+   ],
+   "scale": 5.0
+  },
+  "gun_0_0": {
+   "origin": [
+    78,
+    79
+   ],
+   "scale": 5.0
+  },
+  "pedestal_0": {
+   "origin": [
+    78,
+    40
+   ],
+   "scale": 5.0
+  },
+  "gun_1_1": {
+   "origin": [
+    79,
+    161
+   ],
+   "scale": 5.0
+  },
+  "gun_1_0": {
+   "origin": [
+    77,
+    161
+   ],
+   "scale": 5.0
+  },
+  "pedestal_1": {
+   "origin": [
+    78,
+    40
+   ],
+   "scale": 5.0
+  },
+  "gun_2_1": {
+   "origin": [
+    119,
+    161
+   ],
+   "scale": 5.0
+  },
+  "gun_2_0": {
+   "origin": [
+    119,
+    161
+   ],
+   "scale": 5.0
+  },
+  "pedestal_2": {
+   "origin": [
+    78,
+    40
+   ],
+   "scale": 5.0
+  },
+  "gun_3_1": {
+   "origin": [
+    108,
+    167
+   ],
+   "scale": 5.0
+  },
+  "gun_3_0": {
+   "origin": [
+    108,
+    167
+   ],
+   "scale": 5.0
+  },
+  "pedestal_3": {
+   "origin": [
+    78,
+    40
+   ],
+   "scale": 5.0
+  },
+  "gun_4_1": {
+   "origin": [
+    147,
+    87
+   ],
+   "scale": 5.0
+  },
+  "gun_4_0": {
+   "origin": [
+    147,
+    87
+   ],
+   "scale": 5.0
+  },
+  "pedestal_4": {
+   "origin": [
+    78,
+    40
+   ],
+   "scale": 5.0
+  },
+  "gun_5_1": {
+   "origin": [
+    108,
+    108
+   ],
+   "scale": 5.0
+  },
+  "gun_5_0": {
+   "origin": [
+    108,
+    108
+   ],
+   "scale": 5.0
+  },
+  "pedestal_5": {
+   "origin": [
+    78,
+    40
+   ],
+   "scale": 5.0
+  },
+  "gun_6_1": {
+   "origin": [
+    128,
+    77
+   ],
+   "scale": 5.0
+  },
+  "gun_6_0": {
+   "origin": [
+    128,
+    77
+   ],
+   "scale": 5.0
+  },
+  "pedestal_6": {
+   "origin": [
+    78,
+    40
+   ],
+   "scale": 5.0
+  },
+  "gun_7_1": {
+   "origin": [
+    128,
+    73
+   ],
+   "scale": 5.0
+  },
+  "gun_7_0": {
+   "origin": [
+    128,
+    73
+   ],
+   "scale": 5.0
+  },
+  "pedestal_7": {
+   "origin": [
+    78,
+    40
+   ],
+   "scale": 5.0
+  }
+ },
+ "fx": {
+  "rock": {
+   "origin": [
+    35,
+    35
+   ],
+   "scale": 6.0
+  },
+  "arrow": {
+   "origin": [
+    109,
+    28
+   ],
+   "scale": 6.0
+  },
+  "arrow_gun": {
+   "origin": [
+    109,
+    28
+   ],
+   "scale": 6.0
+  },
+  "bolt": {
+   "origin": [
+    111,
+    28
+   ],
+   "scale": 6.0
+  },
+  "rocket": {
+   "origin": [
+    136,
+    46
+   ],
+   "scale": 6.0
+  },
+  "shell": {
+   "origin": [
+    41,
+    41
+   ],
+   "scale": 6.0
+  },
+  "money": {
+   "origin": [
+    55,
+    34
+   ],
+   "scale": 6.0
+  },
+  "coin": {
+   "origin": [
+    127,
+    127
+   ],
+   "scale": 8.0
+  },
+  "cloud0": {
+   "origin": [
+    149,
+    83
+   ],
+   "scale": 2.0
+  },
+  "cloud1": {
+   "origin": [
+    133,
+    78
+   ],
+   "scale": 2.0
+  },
+  "cloud2": {
+   "origin": [
+    138,
+    75
+   ],
+   "scale": 2.0
+  }
+ },
+ "bg": {
+  "bg0_sky": {
+   "size": [
+    1280,
+    720
+   ],
+   "scale": 1
+  },
+  "bg0_far": {
+   "size": [
+    3200,
+    775
+   ],
+   "scale": 1.25
+  },
+  "bg0_mid": {
+   "size": [
+    3200,
+    775
+   ],
+   "scale": 1.25
+  },
+  "bg0_near": {
+   "size": [
+    3200,
+    775
+   ],
+   "scale": 1.25
+  },
+  "bg1_sky": {
+   "size": [
+    1280,
+    720
+   ],
+   "scale": 1
+  },
+  "bg1_far": {
+   "size": [
+    3200,
+    775
+   ],
+   "scale": 1.25
+  },
+  "bg1_mid": {
+   "size": [
+    3200,
+    775
+   ],
+   "scale": 1.25
+  },
+  "bg1_near": {
+   "size": [
+    3200,
+    775
+   ],
+   "scale": 1.25
+  },
+  "bg2_sky": {
+   "size": [
+    1280,
+    720
+   ],
+   "scale": 1
+  },
+  "bg2_far": {
+   "size": [
+    3200,
+    775
+   ],
+   "scale": 1.25
+  },
+  "bg2_mid": {
+   "size": [
+    3200,
+    775
+   ],
+   "scale": 1.25
+  },
+  "bg2_near": {
+   "size": [
+    3200,
+    775
+   ],
+   "scale": 1.25
+  },
+  "bg3_sky": {
+   "size": [
+    1280,
+    720
+   ],
+   "scale": 1
+  },
+  "bg3_far": {
+   "size": [
+    3200,
+    775
+   ],
+   "scale": 1.25
+  },
+  "bg3_mid": {
+   "size": [
+    3200,
+    775
+   ],
+   "scale": 1.25
+  },
+  "bg3_near": {
+   "size": [
+    3200,
+    775
+   ],
+   "scale": 1.25
+  },
+  "bg4_sky": {
+   "size": [
+    1280,
+    720
+   ],
+   "scale": 1
+  },
+  "bg4_far": {
+   "size": [
+    3200,
+    775
+   ],
+   "scale": 1.25
+  },
+  "bg4_mid": {
+   "size": [
+    3200,
+    775
+   ],
+   "scale": 1.25
+  },
+  "bg4_near": {
+   "size": [
+    3200,
+    775
+   ],
+   "scale": 1.25
+  },
+  "bg5_sky": {
+   "size": [
+    1280,
+    720
+   ],
+   "scale": 1
+  },
+  "bg5_far": {
+   "size": [
+    3200,
+    775
+   ],
+   "scale": 1.25
+  },
+  "bg5_mid": {
+   "size": [
+    3200,
+    775
+   ],
+   "scale": 1.25
+  },
+  "bg5_near": {
+   "size": [
+    3200,
+    775
+   ],
+   "scale": 1.25
+  }
+ }
+}
